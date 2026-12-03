@@ -1,5 +1,80 @@
 [
   {
+    "id": 6,
+    "replaces_id": 6,
+    "title": "Acid–Base Analysis: 9-Step ED Guide",
+    "file": "006-acid-base-analysis-9-step-ed-guide.png",
+    "thumb": "006-acid-base-analysis-9-step-ed-guide.jpg",
+    "categories": [
+      "Renal / Metabolic"
+    ],
+    "tags": [
+      "Resus Binder",
+      "Acid–Base"
+    ],
+    "ccr": false,
+    "binder": true,
+    "studies": true,
+    "width": 1536,
+    "height": 1024,
+    "recent_rank": 999,
+    "high_yield": true,
+    "collection": "Acid–Base Analysis: 9-Step ED Guide",
+    "collection_order": 1
+  },
+  {
+    "width": 2400,
+    "height": 1600,
+    "recent_rank": 0,
+    "uncropped": true,
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "high_yield": true,
+    "thumb": "",
+    "id": "acid-base-severe-acidemia-bicarbonate",
+    "file": "acid-base-severe-acidemia-bicarbonate.png",
+    "title": "Severe Metabolic Acidemia: Bicarbonate and Dialysis",
+    "categories": [
+      "Renal / Metabolic",
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Bicarbonate",
+      "Acidemia",
+      "AKI",
+      "Dialysis"
+    ],
+    "collection": "Acid–Base Analysis: 9-Step ED Guide",
+    "collection_order": 2
+  },
+  {
+    "width": 2400,
+    "height": 1600,
+    "recent_rank": 0,
+    "uncropped": true,
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "high_yield": true,
+    "thumb": "",
+    "id": "adult-intubation-first-pass-confirmation",
+    "file": "adult-intubation-first-pass-confirmation.png",
+    "title": "Adult Airway: First Pass, Capnography and Rescue",
+    "categories": [
+      "Airway & Respiratory"
+    ],
+    "tags": [
+      "RSI",
+      "COVALENT",
+      "DEVICE",
+      "Capnography",
+      "DOPE"
+    ],
+    "collection": "Physiologically Difficult Airway",
+    "collection_order": 2
+  },
+  {
     "id": 74,
     "replaces_id": 74,
     "title": "Syncope in the ED: Three-Part Guide",
@@ -496,13 +571,15 @@
       "RSI",
       "Preoxygenation"
     ],
-    "studies": false,
+    "studies": true,
     "binder": true,
     "ccr": false,
     "width": 2160,
     "height": 2795,
     "high_yield": true,
-    "recent_rank": 0
+    "recent_rank": 999,
+    "collection": "Physiologically Difficult Airway",
+    "collection_order": 1
   },
   {
     "id": "daily-2026-11-14-septic-shock-steroids",
