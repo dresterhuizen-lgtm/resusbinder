@@ -1,5 +1,33 @@
 [
   {
+    "id": "syncope-ecg-patch-explained",
+    "title": "Syncope: What Is an ECG Patch?",
+    "file": "syncope-ecg-patch-explained.png",
+    "thumb": "syncope-ecg-patch-explained.jpg",
+    "categories": [
+      "Cardiac",
+      "Neuro"
+    ],
+    "tags": [
+      "Syncope",
+      "Ambulatory ECG",
+      "Patch",
+      "Holter",
+      "Telemetry",
+      "Resident Education"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Syncope in the ED: Clinical Guide",
+    "collection_order": 3
+  },
+  {
     "id": "acute-pe-alteplase-anticoagulation",
     "title": "Acute PE: Alteplase and Anticoagulation Doses",
     "file": "acute-pe-alteplase-anticoagulation.png",
@@ -105,9 +133,9 @@
   {
     "id": 74,
     "replaces_id": 74,
-    "title": "Syncope in the ED: Three-Part Guide",
-    "file": "syncope-visual-first-look.png",
-    "thumb": "syncope-visual-first-look.jpg",
+    "title": "Syncope in the ED: Clinical Guide",
+    "file": "syncope-first-look.png",
+    "thumb": "syncope-first-look.jpg",
     "categories": [
       "Cardiac",
       "Neuro"
@@ -125,7 +153,7 @@
     "recent_rank": 999,
     "high_yield": true,
     "ccr_featured": false,
-    "collection": "Syncope in the ED: Three-Part Guide",
+    "collection": "Syncope in the ED: Clinical Guide",
     "collection_order": 1,
     "uncropped": true
   },
@@ -187,8 +215,8 @@
   {
     "id": "syncope-ed-risk-before-monitor",
     "title": "Syncope: Risk Before a Patch",
-    "file": "syncope-visual-csrs-disposition.png",
-    "thumb": "syncope-visual-csrs-disposition.jpg",
+    "file": "syncope-risk-and-disposition.png",
+    "thumb": "syncope-risk-and-disposition.jpg",
     "categories": [
       "Cardiac",
       "Neuro"
@@ -208,14 +236,14 @@
     "high_yield": true,
     "recent_rank": 0,
     "uncropped": true,
-    "collection": "Syncope in the ED: Three-Part Guide",
+    "collection": "Syncope in the ED: Clinical Guide",
     "collection_order": 2
   },
   {
     "id": "syncope-ed-monitor-and-aspired",
     "title": "Syncope: Monitoring, Follow-up and ASPIRED",
-    "file": "syncope-visual-monitoring-aspired.png",
-    "thumb": "syncope-visual-monitoring-aspired.jpg",
+    "file": "syncope-monitoring-and-aspired.png",
+    "thumb": "syncope-monitoring-and-aspired.jpg",
     "categories": [
       "Cardiac",
       "Neuro"
@@ -235,8 +263,8 @@
     "high_yield": true,
     "recent_rank": 999,
     "uncropped": true,
-    "collection": "Syncope in the ED: Three-Part Guide",
-    "collection_order": 3
+    "collection": "Syncope in the ED: Clinical Guide",
+    "collection_order": 4
   },
   {
     "categories": [
