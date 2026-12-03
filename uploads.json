@@ -131,7 +131,7 @@
   {
     "id": "acute-pe-ed-outpatient-checklist",
     "title": "Acute PE: Low-Risk Discharge Checklist",
-    "file": "acute-pe-ed-outpatient-checklist.png",
+    "file": "acute-pe-visual-discharge.png",
     "thumb": "",
     "categories": [
       "Shock & Hemodynamics",
@@ -459,7 +459,7 @@
   {
     "id": "acute-pe-ed-topic-review",
     "title": "Acute Pulmonary Embolism in the ED: AHA/ACC A–E Classification",
-    "file": "acute-pe-ed-topic-review.png",
+    "file": "acute-pe-visual-classification.png",
     "thumb": "",
     "categories": [
       "Shock & Hemodynamics",
@@ -474,8 +474,8 @@
     "studies": true,
     "binder": true,
     "ccr": false,
-    "width": 1600,
-    "height": 2240,
+    "width": 2400,
+    "height": 1600,
     "high_yield": true,
     "recent_rank": 0,
     "uncropped": true,
@@ -485,7 +485,7 @@
   {
     "id": "acute-pe-ed-topic-review-2",
     "title": "Acute PE: Diagnosis and Disposition",
-    "file": "acute-pe-ed-diagnosis-disposition.png",
+    "file": "acute-pe-visual-diagnosis.png",
     "thumb": "",
     "categories": [
       "Shock & Hemodynamics",
@@ -500,8 +500,8 @@
     "studies": true,
     "binder": true,
     "ccr": false,
-    "width": 1600,
-    "height": 2240,
+    "width": 2400,
+    "height": 1600,
     "high_yield": true,
     "recent_rank": 999,
     "uncropped": true,
@@ -511,7 +511,7 @@
   {
     "id": "acute-pe-ed-topic-review-3",
     "title": "Acute PE: Resuscitation and Reperfusion",
-    "file": "acute-pe-ed-resuscitation-evidence.png",
+    "file": "acute-pe-visual-reperfusion.png",
     "thumb": "",
     "categories": [
       "Shock & Hemodynamics",
@@ -526,8 +526,8 @@
     "studies": true,
     "binder": true,
     "ccr": false,
-    "width": 1600,
-    "height": 2240,
+    "width": 2400,
+    "height": 1600,
     "high_yield": true,
     "recent_rank": 999,
     "uncropped": true,
