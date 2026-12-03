@@ -1,5 +1,30 @@
 [
   {
+    "id": "pitstop-fluids",
+    "title": "PITSTOP-Fluids: Prehospital Fluids for Suspected Sepsis",
+    "file": "pitstop-fluids.png",
+    "thumb": "",
+    "categories": [
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Studies",
+      "Sepsis",
+      "Prehospital",
+      "Fluids",
+      "PITSTOP",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": false,
+    "ccr": false,
+    "width": 1800,
+    "height": 2200,
+    "high_yield": false,
+    "recent_rank": 0,
+    "uncropped": true
+  },
+  {
     "id": "physiologically-difficult-airway",
     "title": "Physiologically Difficult Airway",
     "file": "physiologically-difficult-airway.png",
@@ -322,3 +347,4 @@
     "collection_order": 9
   }
 ]
+
