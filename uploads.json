@@ -1,5 +1,32 @@
 [
   {
+    "id": "acute-pe-alteplase-anticoagulation",
+    "title": "Acute PE: Alteplase and Anticoagulation Doses",
+    "file": "acute-pe-alteplase-anticoagulation.png",
+    "thumb": "",
+    "categories": [
+      "Shock & Hemodynamics",
+      "Airway & Respiratory"
+    ],
+    "tags": [
+      "PE",
+      "Alteplase",
+      "Systemic thrombolysis",
+      "Anticoagulation",
+      "Cardiac arrest"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Acute Pulmonary Embolism in the ED · 2026 AHA/ACC",
+    "collection_order": 5
+  },
+  {
     "id": 6,
     "replaces_id": 6,
     "title": "Acid–Base Analysis: 9-Step ED Guide",
@@ -131,7 +158,7 @@
   {
     "id": "acute-pe-ed-outpatient-checklist",
     "title": "Acute PE: Low-Risk Discharge Checklist",
-    "file": "acute-pe-visual-discharge.png",
+    "file": "acute-pe-visual-discharge-v2.png",
     "thumb": "",
     "categories": [
       "Shock & Hemodynamics",
@@ -459,7 +486,7 @@
   {
     "id": "acute-pe-ed-topic-review",
     "title": "Acute Pulmonary Embolism in the ED: AHA/ACC A–E Classification",
-    "file": "acute-pe-visual-classification.png",
+    "file": "acute-pe-visual-classification-v2.png",
     "thumb": "",
     "categories": [
       "Shock & Hemodynamics",
@@ -485,7 +512,7 @@
   {
     "id": "acute-pe-ed-topic-review-2",
     "title": "Acute PE: Diagnosis and Disposition",
-    "file": "acute-pe-visual-diagnosis.png",
+    "file": "acute-pe-visual-diagnosis-v2.png",
     "thumb": "",
     "categories": [
       "Shock & Hemodynamics",
@@ -511,7 +538,7 @@
   {
     "id": "acute-pe-ed-topic-review-3",
     "title": "Acute PE: Resuscitation and Reperfusion",
-    "file": "acute-pe-visual-reperfusion.png",
+    "file": "acute-pe-visual-reperfusion-v2.png",
     "thumb": "",
     "categories": [
       "Shock & Hemodynamics",
