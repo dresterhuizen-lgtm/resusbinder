@@ -1,5 +1,56 @@
 [
   {
+    "categories": [
+      "Toxicology"
+    ],
+    "ccr": false,
+    "binder": true,
+    "high_yield": true,
+    "ccr_featured": false,
+    "studies": true,
+    "collection": "Emergency Toxicology Reference Guide",
+    "id": 25,
+    "replaces_id": 25,
+    "title": "Emergency Toxicology Reference Guide",
+    "file": "025-emergency-toxicology-reference-guide.png",
+    "thumb": "025-emergency-toxicology-reference-guide.jpg",
+    "tags": [
+      "Resus Binder",
+      "Toxicology"
+    ],
+    "width": 1536,
+    "height": 1024,
+    "recent_rank": 999,
+    "collection_order": 1
+  },
+  {
+    "categories": [
+      "Toxicology"
+    ],
+    "ccr": false,
+    "binder": true,
+    "high_yield": true,
+    "ccr_featured": false,
+    "studies": true,
+    "collection": "Emergency Toxicology Reference Guide",
+    "id": "emergency-toxicology-mixed-overdose",
+    "title": "Emergency Toxicology: Unknown or Mixed Overdose",
+    "file": "emergency-toxicology-mixed-overdose.png",
+    "thumb": "",
+    "tags": [
+      "Toxicology",
+      "Mixed overdose",
+      "Unknown ingestion",
+      "PADIS",
+      "BRASH-style"
+    ],
+    "width": 1440,
+    "height": 1580,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection_order": 2
+  },
+  {
     "id": "pediatric-airway-01",
     "title": "Pediatric Intubation: Prepare for the First Attempt",
     "file": "pediatric-airway-01.png",
