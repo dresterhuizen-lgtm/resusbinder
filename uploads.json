@@ -3,8 +3,8 @@
     "id": 6,
     "replaces_id": 6,
     "title": "Acid–Base Analysis: 9-Step ED Guide",
-    "file": "006-acid-base-analysis-9-step-ed-guide.png",
-    "thumb": "006-acid-base-analysis-9-step-ed-guide.jpg",
+    "file": "003-acid-base-analysis-clinical-guide.png",
+    "thumb": "003-acid-base-analysis-clinical-guide.jpg",
     "categories": [
       "Renal / Metabolic"
     ],
@@ -15,8 +15,9 @@
     "ccr": false,
     "binder": true,
     "studies": true,
-    "width": 1536,
-    "height": 1024,
+    "width": 1024,
+    "height": 1536,
+    "uncropped": true,
     "recent_rank": 999,
     "high_yield": true,
     "collection": "Acid–Base Analysis: 9-Step ED Guide",
