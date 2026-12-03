@@ -1,5 +1,416 @@
 [
   {
+    "id": "acid-base-severe-acidemia-bicarbonate",
+    "title": "Severe Metabolic Acidemia · Identify the cause before treating the pH",
+    "file": "severe-metabolic-acidemia-01.png",
+    "thumb": "severe-metabolic-acidemia-01.jpg",
+    "categories": [
+      "Renal / Metabolic"
+    ],
+    "tags": [
+      "Acid–Base",
+      "Bicarbonate",
+      "Dialysis",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Acid–Base Analysis: 9-Step ED Guide",
+    "collection_order": 2,
+    "review": "reviews/severe-metabolic-acidemia.html#page-1"
+  },
+  {
+    "id": "severe-metabolic-acidemia-02",
+    "title": "Severe Metabolic Acidemia · Bicarbonate is a bridge, not source control",
+    "file": "severe-metabolic-acidemia-02.png",
+    "thumb": "severe-metabolic-acidemia-02.jpg",
+    "categories": [
+      "Renal / Metabolic"
+    ],
+    "tags": [
+      "Acid–Base",
+      "Bicarbonate",
+      "Dialysis",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Acid–Base Analysis: 9-Step ED Guide",
+    "collection_order": 3,
+    "review": "reviews/severe-metabolic-acidemia.html#page-2"
+  },
+  {
+    "id": "severe-metabolic-acidemia-03",
+    "title": "Severe Metabolic Acidemia · The trials: fewer dialysis starts, not proven survival",
+    "file": "severe-metabolic-acidemia-03.png",
+    "thumb": "severe-metabolic-acidemia-03.jpg",
+    "categories": [
+      "Renal / Metabolic"
+    ],
+    "tags": [
+      "Acid–Base",
+      "Bicarbonate",
+      "Dialysis",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Acid–Base Analysis: 9-Step ED Guide",
+    "collection_order": 4,
+    "review": "reviews/severe-metabolic-acidemia.html#page-3"
+  },
+  {
+    "id": "trauma-calcium-txa-01",
+    "title": "Calcium + TXA in major trauma · First hour: bedside decisions",
+    "file": "trauma-calcium-txa-01.png",
+    "thumb": "trauma-calcium-txa-01.jpg",
+    "categories": [
+      "Trauma / Environmental",
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Trauma First Hour",
+      "Massive Hemorrhage",
+      "TXA",
+      "Calcium",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Trauma First Hour: Calcium & TXA",
+    "collection_order": 1,
+    "review": "reviews/trauma-calcium-txa.html#page-1"
+  },
+  {
+    "id": "trauma-calcium-txa-02",
+    "title": "Calcium + TXA in major trauma · Evidence: what to act on",
+    "file": "trauma-calcium-txa-02.png",
+    "thumb": "trauma-calcium-txa-02.jpg",
+    "categories": [
+      "Trauma / Environmental",
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Trauma First Hour",
+      "Massive Hemorrhage",
+      "TXA",
+      "Calcium",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Trauma First Hour: Calcium & TXA",
+    "collection_order": 2,
+    "review": "reviews/trauma-calcium-txa.html#page-2"
+  },
+  {
+    "id": "hepatic-encephalopathy-01",
+    "title": "Hepatic encephalopathy in the ED · Hepatic encephalopathy | Recognition",
+    "file": "hepatic-encephalopathy-01.png",
+    "thumb": "hepatic-encephalopathy-01.jpg",
+    "categories": [
+      "GI / Pediatrics",
+      "Neuro"
+    ],
+    "tags": [
+      "Cirrhosis",
+      "Hepatic Encephalopathy",
+      "ALTERD",
+      "Lactulose",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Hepatic Encephalopathy in the ED",
+    "collection_order": 1,
+    "review": "reviews/hepatic-encephalopathy.html#page-1"
+  },
+  {
+    "id": "hepatic-encephalopathy-02",
+    "title": "Hepatic encephalopathy in the ED · Hepatic encephalopathy | Workup",
+    "file": "hepatic-encephalopathy-02.png",
+    "thumb": "hepatic-encephalopathy-02.jpg",
+    "categories": [
+      "GI / Pediatrics",
+      "Neuro"
+    ],
+    "tags": [
+      "Cirrhosis",
+      "Hepatic Encephalopathy",
+      "ALTERD",
+      "Lactulose",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Hepatic Encephalopathy in the ED",
+    "collection_order": 2,
+    "review": "reviews/hepatic-encephalopathy.html#page-2"
+  },
+  {
+    "id": "hepatic-encephalopathy-03",
+    "title": "Hepatic encephalopathy in the ED · Hepatic encephalopathy | Treatment",
+    "file": "hepatic-encephalopathy-03.png",
+    "thumb": "hepatic-encephalopathy-03.jpg",
+    "categories": [
+      "GI / Pediatrics",
+      "Neuro"
+    ],
+    "tags": [
+      "Cirrhosis",
+      "Hepatic Encephalopathy",
+      "ALTERD",
+      "Lactulose",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Hepatic Encephalopathy in the ED",
+    "collection_order": 3,
+    "review": "reviews/hepatic-encephalopathy.html#page-3"
+  },
+  {
+    "id": "hepatic-encephalopathy-04",
+    "title": "Hepatic encephalopathy in the ED · Hepatic encephalopathy | Disposition",
+    "file": "hepatic-encephalopathy-04.png",
+    "thumb": "hepatic-encephalopathy-04.jpg",
+    "categories": [
+      "GI / Pediatrics",
+      "Neuro"
+    ],
+    "tags": [
+      "Cirrhosis",
+      "Hepatic Encephalopathy",
+      "ALTERD",
+      "Lactulose",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Hepatic Encephalopathy in the ED",
+    "collection_order": 4,
+    "review": "reviews/hepatic-encephalopathy.html#page-4"
+  },
+  {
+    "id": "older-adult-acute-sdh-01",
+    "title": "Acute subdural hematoma in older adults · Recognize the bleed",
+    "file": "older-adult-acute-sdh-01.png",
+    "thumb": "older-adult-acute-sdh-01.jpg",
+    "categories": [
+      "Neuro",
+      "Trauma / Environmental"
+    ],
+    "tags": [
+      "Traumatic brain injury",
+      "Acute subdural hematoma",
+      "Older adults",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Adult Minor Head Injury in the ED",
+    "collection_order": 3,
+    "review": "reviews/older-adult-acute-sdh.html#page-1"
+  },
+  {
+    "id": "older-adult-acute-sdh-02",
+    "title": "Acute subdural hematoma in older adults · Escalate and reverse",
+    "file": "older-adult-acute-sdh-02.png",
+    "thumb": "older-adult-acute-sdh-02.jpg",
+    "categories": [
+      "Neuro",
+      "Trauma / Environmental"
+    ],
+    "tags": [
+      "Traumatic brain injury",
+      "Acute subdural hematoma",
+      "Older adults",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Adult Minor Head Injury in the ED",
+    "collection_order": 4,
+    "review": "reviews/older-adult-acute-sdh.html#page-2"
+  },
+  {
+    "id": "older-adult-acute-sdh-03",
+    "title": "Acute subdural hematoma in older adults · Monitor, repeat CT and hand over",
+    "file": "older-adult-acute-sdh-03.png",
+    "thumb": "older-adult-acute-sdh-03.jpg",
+    "categories": [
+      "Neuro",
+      "Trauma / Environmental"
+    ],
+    "tags": [
+      "Traumatic brain injury",
+      "Acute subdural hematoma",
+      "Older adults",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Adult Minor Head Injury in the ED",
+    "collection_order": 5,
+    "review": "reviews/older-adult-acute-sdh.html#page-3"
+  },
+  {
+    "id": "airway-ultrasound-cpr-01",
+    "title": "Airway Ultrasound During CPR · Confirm the tube",
+    "file": "airway-ultrasound-cpr-01.png",
+    "thumb": "airway-ultrasound-cpr-01.jpg",
+    "categories": [
+      "Airway & Respiratory",
+      "POCUS & Procedures"
+    ],
+    "tags": [
+      "Airway Ultrasound",
+      "CPR",
+      "Capnography",
+      "Tube Confirmation",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Physiologically Difficult Airway",
+    "collection_order": 3,
+    "review": "reviews/airway-ultrasound-cpr.html#page-1"
+  },
+  {
+    "id": "airway-ultrasound-cpr-02",
+    "title": "Airway Ultrasound During CPR · Use ultrasound as an adjunct",
+    "file": "airway-ultrasound-cpr-02.png",
+    "thumb": "airway-ultrasound-cpr-02.jpg",
+    "categories": [
+      "Airway & Respiratory",
+      "POCUS & Procedures"
+    ],
+    "tags": [
+      "Airway Ultrasound",
+      "CPR",
+      "Capnography",
+      "Tube Confirmation",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Physiologically Difficult Airway",
+    "collection_order": 4,
+    "review": "reviews/airway-ultrasound-cpr.html#page-2"
+  },
+  {
+    "id": "airway-ultrasound-cpr-03",
+    "title": "Airway Ultrasound During CPR · Put the evidence to work",
+    "file": "airway-ultrasound-cpr-03.png",
+    "thumb": "airway-ultrasound-cpr-03.jpg",
+    "categories": [
+      "Airway & Respiratory",
+      "POCUS & Procedures"
+    ],
+    "tags": [
+      "Airway Ultrasound",
+      "CPR",
+      "Capnography",
+      "Tube Confirmation",
+      "JournalFeed"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Physiologically Difficult Airway",
+    "collection_order": 5,
+    "review": "reviews/airway-ultrasound-cpr.html#page-3"
+  },
+  {
     "id": "syncope-ecg-patch-explained",
     "title": "Syncope: What Is an ECG Patch?",
     "file": "syncope-ecg-patch-explained.png",
@@ -77,32 +488,6 @@
     "high_yield": true,
     "collection": "Acid–Base Analysis: 9-Step ED Guide",
     "collection_order": 1
-  },
-  {
-    "width": 2400,
-    "height": 1600,
-    "recent_rank": 0,
-    "uncropped": true,
-    "studies": true,
-    "binder": true,
-    "ccr": false,
-    "high_yield": true,
-    "thumb": "",
-    "id": "acid-base-severe-acidemia-bicarbonate",
-    "file": "acid-base-severe-acidemia-visual.png",
-    "title": "Severe Metabolic Acidemia: Bicarbonate and Dialysis",
-    "categories": [
-      "Renal / Metabolic",
-      "Shock & Hemodynamics"
-    ],
-    "tags": [
-      "Bicarbonate",
-      "Acidemia",
-      "AKI",
-      "Dialysis"
-    ],
-    "collection": "Acid–Base Analysis: 9-Step ED Guide",
-    "collection_order": 2
   },
   {
     "width": 2400,
