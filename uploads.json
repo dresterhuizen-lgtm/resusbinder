@@ -1,5 +1,200 @@
 [
   {
+    "id": "pediatric-airway-01",
+    "title": "Pediatric Intubation: Prepare for the First Attempt",
+    "file": "pediatric-airway-01.png",
+    "thumb": "",
+    "categories": [
+      "Airway & Respiratory",
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Pediatric",
+      "PALS",
+      "RSI",
+      "BRASH-style",
+      "First-pass",
+      "NEAR4KIDS",
+      "NEAR4PEM"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 1440,
+    "height": 1690,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Pediatric Intubation & Peri-Intubation Arrest",
+    "collection_order": 1
+  },
+  {
+    "id": "pediatric-airway-02",
+    "title": "Pediatric Intubation: Failed Pass, Bradycardia and Arrest",
+    "file": "pediatric-airway-02.png",
+    "thumb": "",
+    "categories": [
+      "Airway & Respiratory",
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Pediatric",
+      "PALS",
+      "RSI",
+      "BRASH-style",
+      "First-pass",
+      "NEAR4KIDS",
+      "NEAR4PEM"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 1440,
+    "height": 1690,
+    "high_yield": true,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Pediatric Intubation & Peri-Intubation Arrest",
+    "collection_order": 2
+  },
+  {
+    "id": "pediatric-airway-03",
+    "title": "Pediatric Intubation: Two Studies, One Bedside Decision",
+    "file": "pediatric-airway-03.png",
+    "thumb": "",
+    "categories": [
+      "Airway & Respiratory",
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Pediatric",
+      "PALS",
+      "RSI",
+      "BRASH-style",
+      "First-pass",
+      "NEAR4KIDS",
+      "NEAR4PEM"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 1440,
+    "height": 1690,
+    "high_yield": true,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Pediatric Intubation & Peri-Intubation Arrest",
+    "collection_order": 3
+  },
+  {
+    "id": "continuous-vertigo-01",
+    "title": "Continuous Vertigo: Timing, Gait and HINTS+",
+    "file": "continuous-vertigo-01.png",
+    "thumb": "",
+    "categories": [
+      "Neuro"
+    ],
+    "tags": [
+      "Vertigo",
+      "HINTS+",
+      "Posterior circulation stroke",
+      "GRACE-3",
+      "BRASH-style"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 1440,
+    "height": 1690,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Continuous Vertigo in the ED",
+    "collection_order": 1
+  },
+  {
+    "id": "continuous-vertigo-02",
+    "title": "Continuous Vertigo: Imaging, Escalation and Discharge",
+    "file": "continuous-vertigo-02.png",
+    "thumb": "",
+    "categories": [
+      "Neuro"
+    ],
+    "tags": [
+      "Vertigo",
+      "HINTS+",
+      "Posterior circulation stroke",
+      "GRACE-3",
+      "BRASH-style"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 1440,
+    "height": 1690,
+    "high_yield": true,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Continuous Vertigo in the ED",
+    "collection_order": 2
+  },
+  {
+    "id": "minor-head-injury-01",
+    "title": "Adult Minor Head Injury: Who Needs a CT?",
+    "file": "minor-head-injury-01.png",
+    "thumb": "",
+    "categories": [
+      "Neuro",
+      "Trauma / Environmental"
+    ],
+    "tags": [
+      "Traumatic brain injury",
+      "Canadian CT Head Rule",
+      "GFAP",
+      "UCH-L1",
+      "Anticoagulation",
+      "BRASH-style"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 1440,
+    "height": 1690,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Adult Minor Head Injury in the ED",
+    "collection_order": 1
+  },
+  {
+    "id": "minor-head-injury-02",
+    "title": "Adult Minor Head Injury: Disposition and Biomarkers",
+    "file": "minor-head-injury-02.png",
+    "thumb": "",
+    "categories": [
+      "Neuro",
+      "Trauma / Environmental"
+    ],
+    "tags": [
+      "Traumatic brain injury",
+      "Canadian CT Head Rule",
+      "GFAP",
+      "UCH-L1",
+      "Anticoagulation",
+      "BRASH-style"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 1440,
+    "height": 1690,
+    "high_yield": true,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Adult Minor Head Injury in the ED",
+    "collection_order": 2
+  },
+  {
     "id": "acute-pe-ed-topic-review",
     "title": "Acute Pulmonary Embolism in the ED: AHA/ACC A–E Classification",
     "file": "acute-pe-ed-topic-review.png",
