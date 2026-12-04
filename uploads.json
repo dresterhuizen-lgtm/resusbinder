@@ -1,5 +1,167 @@
 [
   {
+    "id": "septic-shock-crt-01",
+    "title": "Septic Shock · MAP is back up. Is perfusion back?",
+    "file": "septic-shock-crt-01.png",
+    "thumb": "septic-shock-crt-01.jpg",
+    "categories": [
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Sepsis",
+      "Capillary Refill",
+      "ANDROMEDA-SHOCK-2",
+      "Perfusion",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Septic Shock: Capillary Refill–Guided ED Approach",
+    "collection_order": 1,
+    "review": "reviews/septic-shock-crt.html#page-1"
+  },
+  {
+    "id": "septic-shock-crt-02",
+    "title": "Septic Shock · Measure refill well. Read it with context.",
+    "file": "septic-shock-crt-02.png",
+    "thumb": "septic-shock-crt-02.jpg",
+    "categories": [
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Sepsis",
+      "Capillary Refill",
+      "ANDROMEDA-SHOCK-2",
+      "Perfusion",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Septic Shock: Capillary Refill–Guided ED Approach",
+    "collection_order": 2,
+    "review": "reviews/septic-shock-crt.html#page-2"
+  },
+  {
+    "id": "septic-shock-crt-03",
+    "title": "Septic Shock · Septic shock: the trial’s first tier",
+    "file": "septic-shock-crt-03.png",
+    "thumb": "septic-shock-crt-03.jpg",
+    "categories": [
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Sepsis",
+      "Capillary Refill",
+      "ANDROMEDA-SHOCK-2",
+      "Perfusion",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Septic Shock: Capillary Refill–Guided ED Approach",
+    "collection_order": 3,
+    "review": "reviews/septic-shock-crt.html#page-3"
+  },
+  {
+    "id": "septic-shock-crt-04",
+    "title": "Septic Shock · Still slow: echo, then selected trials",
+    "file": "septic-shock-crt-04.png",
+    "thumb": "septic-shock-crt-04.jpg",
+    "categories": [
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Sepsis",
+      "Capillary Refill",
+      "ANDROMEDA-SHOCK-2",
+      "Perfusion",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Septic Shock: Capillary Refill–Guided ED Approach",
+    "collection_order": 4,
+    "review": "reviews/septic-shock-crt.html#page-4"
+  },
+  {
+    "id": "septic-shock-crt-05",
+    "title": "Septic Shock · If it isn’t just sepsis: re-open the differential",
+    "file": "septic-shock-crt-05.png",
+    "thumb": "septic-shock-crt-05.jpg",
+    "categories": [
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Sepsis",
+      "Capillary Refill",
+      "ANDROMEDA-SHOCK-2",
+      "Perfusion",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Septic Shock: Capillary Refill–Guided ED Approach",
+    "collection_order": 5,
+    "review": "reviews/septic-shock-crt.html#page-5"
+  },
+  {
+    "id": "septic-shock-crt-06",
+    "title": "Septic Shock · What the evidence changes at the bedside",
+    "file": "septic-shock-crt-06.png",
+    "thumb": "septic-shock-crt-06.jpg",
+    "categories": [
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Sepsis",
+      "Capillary Refill",
+      "ANDROMEDA-SHOCK-2",
+      "Perfusion",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Septic Shock: Capillary Refill–Guided ED Approach",
+    "collection_order": 6,
+    "review": "reviews/septic-shock-crt.html#page-6"
+  },
+  {
     "id": "acid-base-severe-acidemia-bicarbonate",
     "title": "Severe Metabolic Acidemia · Identify the cause before treating the pH",
     "file": "severe-metabolic-acidemia-01.png",
