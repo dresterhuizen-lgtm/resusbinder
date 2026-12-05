@@ -1,5 +1,302 @@
 [
   {
+    "id": "opioid-withdrawal-ed-01",
+    "title": "Opioid Withdrawal · Recognize it. Rule out the dangerous mimics.",
+    "file": "opioid-withdrawal-ed-01.png",
+    "thumb": "opioid-withdrawal-ed-01.jpg",
+    "categories": [
+      "Toxicology"
+    ],
+    "tags": [
+      "Opioid Withdrawal",
+      "Buprenorphine",
+      "Methadone",
+      "COWS",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "collection": "Opioid Withdrawal in the ED",
+    "collection_order": 1,
+    "review": "reviews/opioid-withdrawal-ed.html#page-1"
+  },
+  {
+    "id": "opioid-withdrawal-ed-02",
+    "title": "Opioid Withdrawal · Score what you see, not what you assume",
+    "file": "opioid-withdrawal-ed-02.png",
+    "thumb": "opioid-withdrawal-ed-02.jpg",
+    "categories": [
+      "Toxicology"
+    ],
+    "tags": [
+      "Opioid Withdrawal",
+      "Buprenorphine",
+      "Methadone",
+      "COWS",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Opioid Withdrawal in the ED",
+    "collection_order": 2,
+    "review": "reviews/opioid-withdrawal-ed.html#page-2"
+  },
+  {
+    "id": "opioid-withdrawal-ed-03",
+    "title": "Opioid Withdrawal · Choose treatment before choosing a dose",
+    "file": "opioid-withdrawal-ed-03.png",
+    "thumb": "opioid-withdrawal-ed-03.jpg",
+    "categories": [
+      "Toxicology"
+    ],
+    "tags": [
+      "Opioid Withdrawal",
+      "Buprenorphine",
+      "Methadone",
+      "COWS",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Opioid Withdrawal in the ED",
+    "collection_order": 3,
+    "review": "reviews/opioid-withdrawal-ed.html#page-3"
+  },
+  {
+    "id": "opioid-withdrawal-ed-04",
+    "title": "Opioid Withdrawal · Standard start versus “not yet”",
+    "file": "opioid-withdrawal-ed-04.png",
+    "thumb": "opioid-withdrawal-ed-04.jpg",
+    "categories": [
+      "Toxicology"
+    ],
+    "tags": [
+      "Opioid Withdrawal",
+      "Buprenorphine",
+      "Methadone",
+      "COWS",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Opioid Withdrawal in the ED",
+    "collection_order": 4,
+    "review": "reviews/opioid-withdrawal-ed.html#page-4"
+  },
+  {
+    "id": "opioid-withdrawal-ed-05",
+    "title": "Opioid Withdrawal · When the first dose seems to make it worse",
+    "file": "opioid-withdrawal-ed-05.png",
+    "thumb": "opioid-withdrawal-ed-05.jpg",
+    "categories": [
+      "Toxicology"
+    ],
+    "tags": [
+      "Opioid Withdrawal",
+      "Buprenorphine",
+      "Methadone",
+      "COWS",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Opioid Withdrawal in the ED",
+    "collection_order": 5,
+    "review": "reviews/opioid-withdrawal-ed.html#page-5"
+  },
+  {
+    "id": "opioid-withdrawal-ed-06",
+    "title": "Opioid Withdrawal · Clonidine, Precedex or benzos?",
+    "file": "opioid-withdrawal-ed-06.png",
+    "thumb": "opioid-withdrawal-ed-06.jpg",
+    "categories": [
+      "Toxicology"
+    ],
+    "tags": [
+      "Opioid Withdrawal",
+      "Buprenorphine",
+      "Methadone",
+      "COWS",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Opioid Withdrawal in the ED",
+    "collection_order": 6,
+    "review": "reviews/opioid-withdrawal-ed.html#page-6"
+  },
+  {
+    "id": "opioid-withdrawal-ed-07",
+    "title": "Opioid Withdrawal · Near arrest? Resuscitate first.",
+    "file": "opioid-withdrawal-ed-07.png",
+    "thumb": "opioid-withdrawal-ed-07.jpg",
+    "categories": [
+      "Toxicology"
+    ],
+    "tags": [
+      "Opioid Withdrawal",
+      "Buprenorphine",
+      "Methadone",
+      "COWS",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Opioid Withdrawal in the ED",
+    "collection_order": 7,
+    "review": "reviews/opioid-withdrawal-ed.html#page-7"
+  },
+  {
+    "id": "opioid-withdrawal-ed-08",
+    "title": "Opioid Withdrawal · Still unstable? Separate the syndromes.",
+    "file": "opioid-withdrawal-ed-08.png",
+    "thumb": "opioid-withdrawal-ed-08.jpg",
+    "categories": [
+      "Toxicology"
+    ],
+    "tags": [
+      "Opioid Withdrawal",
+      "Buprenorphine",
+      "Methadone",
+      "COWS",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Opioid Withdrawal in the ED",
+    "collection_order": 8,
+    "review": "reviews/opioid-withdrawal-ed.html#page-8"
+  },
+  {
+    "id": "opioid-withdrawal-ed-09",
+    "title": "Opioid Withdrawal · Three cases: choose the first move",
+    "file": "opioid-withdrawal-ed-09.png",
+    "thumb": "opioid-withdrawal-ed-09.jpg",
+    "categories": [
+      "Toxicology"
+    ],
+    "tags": [
+      "Opioid Withdrawal",
+      "Buprenorphine",
+      "Methadone",
+      "COWS",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Opioid Withdrawal in the ED",
+    "collection_order": 9,
+    "review": "reviews/opioid-withdrawal-ed.html#page-9"
+  },
+  {
+    "id": "opioid-withdrawal-ed-10",
+    "title": "Opioid Withdrawal · Special situations that change the plan",
+    "file": "opioid-withdrawal-ed-10.png",
+    "thumb": "opioid-withdrawal-ed-10.jpg",
+    "categories": [
+      "Toxicology"
+    ],
+    "tags": [
+      "Opioid Withdrawal",
+      "Buprenorphine",
+      "Methadone",
+      "COWS",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Opioid Withdrawal in the ED",
+    "collection_order": 10,
+    "review": "reviews/opioid-withdrawal-ed.html#page-10"
+  },
+  {
+    "id": "opioid-withdrawal-ed-11",
+    "title": "Opioid Withdrawal · The next dose is part of the ED treatment",
+    "file": "opioid-withdrawal-ed-11.png",
+    "thumb": "opioid-withdrawal-ed-11.jpg",
+    "categories": [
+      "Toxicology"
+    ],
+    "tags": [
+      "Opioid Withdrawal",
+      "Buprenorphine",
+      "Methadone",
+      "COWS",
+      "Alberta"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "collection": "Opioid Withdrawal in the ED",
+    "collection_order": 11,
+    "review": "reviews/opioid-withdrawal-ed.html#page-11"
+  },
+  {
     "id": "septic-shock-crt-01",
     "title": "Septic Shock · MAP is back up. Is perfusion back?",
     "file": "septic-shock-crt-01.png",
