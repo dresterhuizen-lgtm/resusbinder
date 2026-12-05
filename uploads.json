@@ -1,5 +1,34 @@
 [
   {
+    "id": "adult-difficult-airway-abcd",
+    "title": "Adult Difficult Airway · Plans A–D and the STARS Oxygenation Check",
+    "file": "adult-difficult-airway-abcd.png",
+    "thumb": "adult-difficult-airway-abcd.jpg",
+    "categories": [
+      "Airway & Respiratory"
+    ],
+    "tags": [
+      "Difficult Airway",
+      "DAS",
+      "STARS",
+      "CICO",
+      "CVCO",
+      "eFONA",
+      "Cricothyrotomy",
+      "Capnography",
+      "Double Setup"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2400,
+    "height": 1600,
+    "high_yield": true,
+    "recent_rank": 0,
+    "uncropped": true,
+    "review": "reviews/adult-difficult-airway-abcd.html#page-1"
+  },
+  {
     "id": "arise-fluids-ed-01",
     "title": "ARISE FLUIDS · Early pressors or more fluid?",
     "file": "arise-fluids-ed-01.png",
