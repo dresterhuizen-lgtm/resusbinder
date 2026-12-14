@@ -26,7 +26,133 @@
     "high_yield": true,
     "recent_rank": 0,
     "uncropped": true,
-    "review": "reviews/cirrhosis-in-the-er.html#page-1"
+    "review": "reviews/cirrhosis-in-the-er.html#page-1",
+    "collection": "Cirrhosis in the ER",
+    "collection_order": 1
+  },
+  {
+    "id": "cirrhosis-in-the-er-02",
+    "title": "Cirrhosis in the ER · Suspected Variceal Hemorrhage",
+    "file": "cirrhosis-in-the-er-02.png",
+    "thumb": "cirrhosis-in-the-er-02.jpg",
+    "categories": [
+      "GI / Pediatrics",
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Cirrhosis",
+      "Variceal Bleeding",
+      "West Haven",
+      "Hepatic Encephalopathy",
+      "SBP",
+      "Hepatorenal Syndrome",
+      "TIPS",
+      "Hepatic Hydrothorax"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2376,
+    "height": 1836,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "review": "reviews/cirrhosis-in-the-er.html#page-2",
+    "collection": "Cirrhosis in the ER",
+    "collection_order": 2
+  },
+  {
+    "id": "cirrhosis-in-the-er-03",
+    "title": "Cirrhosis in the ER · Altered Mental Status",
+    "file": "cirrhosis-in-the-er-03.png",
+    "thumb": "cirrhosis-in-the-er-03.jpg",
+    "categories": [
+      "GI / Pediatrics",
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Cirrhosis",
+      "Variceal Bleeding",
+      "West Haven",
+      "Hepatic Encephalopathy",
+      "SBP",
+      "Hepatorenal Syndrome",
+      "TIPS",
+      "Hepatic Hydrothorax"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2376,
+    "height": 1836,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "review": "reviews/cirrhosis-in-the-er.html#page-3",
+    "collection": "Cirrhosis in the ER",
+    "collection_order": 3
+  },
+  {
+    "id": "cirrhosis-in-the-er-04",
+    "title": "Cirrhosis in the ER · Dyspnea & Hypoxemia",
+    "file": "cirrhosis-in-the-er-04.png",
+    "thumb": "cirrhosis-in-the-er-04.jpg",
+    "categories": [
+      "GI / Pediatrics",
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Cirrhosis",
+      "Variceal Bleeding",
+      "West Haven",
+      "Hepatic Encephalopathy",
+      "SBP",
+      "Hepatorenal Syndrome",
+      "TIPS",
+      "Hepatic Hydrothorax"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2376,
+    "height": 1836,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "review": "reviews/cirrhosis-in-the-er.html#page-4",
+    "collection": "Cirrhosis in the ER",
+    "collection_order": 4
+  },
+  {
+    "id": "cirrhosis-in-the-er-05",
+    "title": "Cirrhosis in the ER · Rescue Bleeding & Hemostasis",
+    "file": "cirrhosis-in-the-er-05.png",
+    "thumb": "cirrhosis-in-the-er-05.jpg",
+    "categories": [
+      "GI / Pediatrics",
+      "Shock & Hemodynamics"
+    ],
+    "tags": [
+      "Cirrhosis",
+      "Variceal Bleeding",
+      "West Haven",
+      "Hepatic Encephalopathy",
+      "SBP",
+      "Hepatorenal Syndrome",
+      "TIPS",
+      "Hepatic Hydrothorax"
+    ],
+    "studies": true,
+    "binder": true,
+    "ccr": false,
+    "width": 2376,
+    "height": 1836,
+    "high_yield": false,
+    "recent_rank": 999,
+    "uncropped": true,
+    "review": "reviews/cirrhosis-in-the-er.html#page-5",
+    "collection": "Cirrhosis in the ER",
+    "collection_order": 5
   },
   {
     "id": "glp1-gastric-ultrasound-01",

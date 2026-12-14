@@ -181,10 +181,10 @@ function resultDetail(p){
  const jump=href?'<a class="search-jump" href="'+esc(url(href))+'">'+(match.pdfPage?'Open PDF page '+match.pdfPage:'Open review page')+' →</a>':'';
  return snippet+jump;
 }
-function render(){state.visible=filtered();const g=$('#grid');g.innerHTML='';const title=state.view==='category'?state.category:state.view==='binder'?'Resus Binder':state.view==='studies'?'Studies':state.view==='ccr'?'CCR One-Pagers':state.view==='high'?'High-Yield':'All one-pagers';$('#viewTitle').textContent=title;$('#viewEyebrow').textContent=state.view==='category'?'Topic':state.view==='studies'?'Clinical learning library':'Browse';$('#resultCount').textContent=`${state.visible.length} page${state.visible.length===1?'':'s'}`;const homeVisible=(state.view==='all'&&!state.q);$('#homeDash').classList.toggle('hidden',!homeVisible);$('#empty').style.display=state.visible.length?'none':'block';
+function render(){const visible=filtered();const g=$('#grid');g.innerHTML='';const title=state.view==='category'?state.category:state.view==='binder'?'Resus Binder':state.view==='studies'?'Studies':state.view==='ccr'?'CCR One-Pagers':state.view==='high'?'High-Yield':'All one-pagers';$('#viewTitle').textContent=title;$('#viewEyebrow').textContent=state.view==='category'?'Topic':state.view==='studies'?'Clinical learning library':'Browse';$('#resultCount').textContent=`${visible.length} page${visible.length===1?'':'s'}`;const homeVisible=(state.view==='all'&&!state.q);$('#homeDash').classList.toggle('hidden',!homeVisible);$('#empty').style.display=visible.length?'none':'block';
  $('#keywordNote').hidden=!state.q; $('#keywordNote').textContent=keywordStatus==='ready'?'Searching titles and page text. Infographic matches use text recognition.':keywordStatus==='loading'?'Loading page text for keyword search…':'Page text unavailable. Searching titles and tags only.';
- const collection=state.view==='studies'&&!state.q?state.visible.filter(p=>p.collection):[];
- const standalone=state.view==='studies'&&!state.q?state.visible.filter(p=>!p.collection):state.visible;
+ const collection=state.view==='studies'&&!state.q?visible.filter(p=>p.collection):[];
+ const standalone=state.view==='studies'&&!state.q?visible.filter(p=>!p.collection):visible;
  if(collection.length){
    const groups=new Map();
    for(const p of collection){
